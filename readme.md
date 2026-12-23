@@ -60,6 +60,10 @@ OEE (Overall Equipment Effectiveness) is calculated from its three standard comp
 
 * **OEE** = `Availability × Performance × Quality`
 
+### Reliability Metrics (Unplanned Breakdowns Only: `is_planned = 0`)
+- **MTBF (Mean Time Between Failures, hrs)** = `SUM(actual_runtime_min) / (unplanned_breakdowns × 60)` *(average hours a machine runs before breaking down — higher is better)*
+- **MTTR (Mean Time To Repair, min)** = `SUM(unplanned_duration_min) / unplanned_breakdowns` *(average minutes to repair a breakdown — lower is better)*
+  
 ### Weighting Approach (Ratio of Sums vs. Simple Averages)
 
 * **Weighted (Power BI DAX — Source of Truth):** Every card and visual computes **ratio of sums** across the active filter context (using `SUMX` for row-by-row `total_units * ideal_cycle_time_sec` before dividing by `60 * SUM(actual_runtime_min)`). This prevents short runs from carrying the same weight as full shifts and avoids the `SUM(A) × SUM(B)` multiplication trap. **Result: 82.28% plant-wide OEE.**
