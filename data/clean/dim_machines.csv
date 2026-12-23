@@ -1,0 +1,10 @@
+machine_id,machine_name,line_id,machine_type,install_year,ideal_cycle_time_sec,rated_hourly_capacity,maintenance_interval_hrs
+M-01,CNC Lathe A1,Line_1,CNC_Lathe,2021,24.0,150,450
+M-02,CNC Mill B1,Line_1,CNC_Mill,2020,28.0,128,400
+M-03,Robotic Welder W1,Line_1,Welder,2022,22.0,163,500
+M-04,Hydraulic Press P1,Line_2,Press,2018,32.0,112,300
+M-05,Auto Assembler A2,Line_2,Assembler,2021,26.0,138,420
+M-06,Torque Station T1,Line_2,Torque_Unit,2023,20.0,180,600
+M-07,Vision Inspector V1,Line_3,Inspection,2022,18.0,200,550
+M-08,Case Packer C1,Line_3,Packer,2019,25.0,144,380
+M-09,Palletizer L1,Line_3,Palletizer,2020,21.0,171,480

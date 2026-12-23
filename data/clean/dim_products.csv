@@ -1,0 +1,7 @@
+product_id,product_name,category,unit_price_usd,unit_cost_usd,target_daily_units
+SKU-101,Precision Axle Shaft,Powertrain,145.0,82.0,420
+SKU-102,Hydraulic Valve Body,Hydraulics,210.0,118.0,360
+SKU-103,Stamped Bracket Assembly,Chassis,68.0,34.0,520
+SKU-104,Gearbox Housing,Powertrain,295.0,165.0,300
+SKU-105,Brake Caliper Piston,Braking,92.0,48.0,480
+SKU-106,Sensor Mounting Flange,Electronics,54.0,25.0,550
